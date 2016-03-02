@@ -251,5 +251,26 @@ Superloop API 文档
 |        name       | table |  
 | -------------------- | -------- | 
 | 用户表             |  [users](table.html#users)    |
-
-
+| 用户标签表             |  [users](table.html#user_tags)    |
+| 教育经历表           |  [users](table.html#education    |
+|工作经历表             |  [users](table.html#work_history)    |
+| 分享附件表           |  [users](table.html#broadcast_attachments)    |
+| 分享评论表            |  [users](table.html#broadcast_comments)    |
+| 分享点赞表             |  [users](table.html#broadcast_thumbups)    |
+| 分享评论点赞表            |  [users](table.html#broadcast_comment_thumbups)    |
+| 话题表             |  [users](table.html#topics)    |
+| 话题点赞表             |  [users](table.html#topic_thumbups    |
+| 话题回复表             |  [users](table.html#topic_replies)    |
+| 话题回复点赞表            |  [users](table.html#topic_replies_thumbups)    |
+|  话题分类表             |  [users](table.html#topic_tags)    |
+| 话题关注表             |  [users](table.html#topic_follows)    |
+| 分享收藏表             |  [users](table.html#favourite_broadcasts)    |
+| 分享收藏表             |  [users](table.html#favourite_topics)    |
+| 用户余额表           |  [users](table.html#credits)    |
+| 收支记录表             |  [users](table.html#transactions)    |
+| 地点表            |  [users](table.html#locations)    |
+| 标签表             |  [users](table.html#tags    |
+| 举报表            |  [users](table.html#reports)    |
+| 关注人关联表             |  [users](table.html#user_follows)    |
+| 审核记录表             |  [users](table.html#verification_records)    |
+| 审核资料             |  [users](table.html#verification_materials)    |
