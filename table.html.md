@@ -10,9 +10,10 @@ Superloop数据库表结构
 - 带!项目为主键
 - 带(U)项目为UNIQUE索引
 
+<a name="users"></a>
 users表
 -------
-<a name="users"></a>
+
 
 > 用户数据表
 
@@ -41,6 +42,7 @@ users表
 - admin 管理员
 - root 超级管理员
 
+<a name="user_tags"></a>
 user_tags表
 -----------------
 
@@ -51,6 +53,7 @@ user_tags表
 | user_id*! | INT  | 用户id |
 | tag_id*   | INT  | 标签id |
 
+<a name="education"></a>
 education表
 -------------------
 
@@ -64,6 +67,7 @@ education表
 | first_year  | YEAR         | 入学时间   |
 | department  | VARCHAR(255) | 院系       |
 
+<a name="work_history"></a>
 work_history表
 --------------
 
@@ -79,6 +83,7 @@ work_history表
 | start_date | DATE         | 开始时间   |
 | end_date   | DATE         | u   |
 
+<a name="broadcasts"></a>
 broadcasts表
 ------------
 
@@ -91,6 +96,7 @@ broadcasts表
 | content  | VARCHAR(600) | 分享内容 |
 | created  | TIMESTAMP    | 创建时间 |
 
+<a name="broadcast_attachments"></a>
 broadcast_attachments表
 -----------------------
 
@@ -103,7 +109,7 @@ broadcast_attachments表
 | attachment_url  | VARCHAR(2083) | 附件URL  |
 | attachment_type | VARCHAR(10)   | 附件类型 |
 
-
+<a name="broadcast_comments"></a>
 broadcast_comments表
 --------------------
 
@@ -117,6 +123,7 @@ broadcast_comments表
 | content       | VARCHAR(600) | 评论内容 |
 | created       | TIMESTAMP    | 发表时间 |
 
+<a name="broadcast_thumbups"></a>
 broadcast_thumbups表
 --------------------
 
@@ -127,6 +134,7 @@ broadcast_thumbups表
 | user_id*!      | INT  | 用户id |
 | broadcast_id*! | INT  | 分享id |
 
+<a name="broadcast_comment_thumbups"></a>
 broadcast_comment_thumbups表
 ----------------------------
 
@@ -137,6 +145,7 @@ broadcast_comment_thumbups表
 | user_id*!              | INT  | 用户id     |
 | broadcast_comment_id*! | INT  | 分享评论id |
 
+<a name="topics"></a>
 topics表
 --------
 
@@ -151,6 +160,7 @@ topics表
 | views    | INT           | 查看计数 |
 | created  | TIMESTAMP     | 发表时间 |
 
+<a name="topic_thumbups"></a>
 topic_thumbups表
 ------------------------
 
@@ -161,6 +171,7 @@ topic_thumbups表
 | topic_id*! | INT  | 话题id |
 | user_id*!  | INT  | 用户id |
 
+<a name="topic_replies"></a>
 topic_replies表
 ---------------
 
@@ -174,6 +185,7 @@ topic_replies表
 | content   | VARCHAR(4095) | 回复内容 |
 | created   | TIMESTAMP     | 发表时间 |
 
+<a name="topic_replies_thumbups"></a>
 topic_replies_thumbups表
 ------------------------
 
@@ -184,6 +196,7 @@ topic_replies_thumbups表
 | topic_reply_id*! | INT  | 话题回复id |
 | user_id*!        | INT  | 用户id     |
 
+<a name="topic_tags"></a>
 topic_tags表
 ------------------
 
@@ -194,7 +207,7 @@ topic_tags表
 | topic_id*! | INT  | 话题id |
 | tag_id*!   | INT  | 分类id |
 
-
+<a name="topic_follows"></a>
 topic_follows表
 ---------------
 
@@ -205,6 +218,7 @@ topic_follows表
 | topic_id*! | INT  | 话题id |
 | user_id*!  | INT  | 用户id |
 
+<a name="favourite_broadcasts"></a>
 favourite_broadcasts表
 ----------------------
 
@@ -215,6 +229,7 @@ favourite_broadcasts表
 | broadcast_id*! | INT  | 分享id |
 | user_id*!      | INT  | 用户id |
 
+<a name="favourite_topics"></a>
 favourite_topics表
 ----------------------
 
@@ -225,6 +240,7 @@ favourite_topics表
 | topic_id*! | INT  | 话题id |
 | user_id*!  | INT  | 用户id |
 
+<a name="credits"></a>
 credits表
 --------
 
@@ -237,6 +253,7 @@ credits表
 
 **！注：余额的单位为分**
 
+<a name="transactions"></a>
 transactions表
 --------------
 
@@ -252,6 +269,7 @@ transactions表
 
 **！注：余额的单位为分**
 
+<a name="locations"></a>
 locations表
 -----------
 
@@ -263,6 +281,7 @@ locations表
 | parent_id | INT          | 父级地点id |
 | name      | VARCHAR(255) | 地名       |
 
+<a name="tags"></a>
 tags表
 ------
 
@@ -274,6 +293,7 @@ tags表
 | parent_id | INT          | 父标签id |
 | name      | VARCHAR(255) | 标签名   |
 
+<a name="reports"></a>
 reports表
 --------
 
@@ -294,9 +314,7 @@ reports表
 - processing 举报处理中
 - processed 举报处理完成
 
-
-
-
+<a name="user_follows"></a>
 user_follows表
 ---------------
 >关注人关联表
@@ -305,9 +323,8 @@ user_follows表
 | user_id          | INT     | 用户ID     |
 | follow_user_id   | INT      | 关注用户ID |
 
-
-
-verification_records
+<a name="verification_records"></a>
+verification_records表
 ----------------
 > 审核记录表
 
@@ -320,9 +337,8 @@ verification_records
 | created         | INT         | 分类id    |
 | state           | INT         | 分类id    |
 
-
-
-verification_materials
+<a name="verification_materials"></a>
+verification_materials表
 ------------------------
 > 审核资料
 
@@ -332,7 +348,6 @@ verification_materials
 | verification_record_id*   | INT         | 分类id    |
 | material_type     	 	| INT         | 分类id    |
 | url       			    | INT         | 分类id    |
-
 
 
 
