@@ -320,6 +320,7 @@ user_follows表
 >关注人关联表
 
 | 字段名            | 类型     | 说明       |
+| -------------   | ------------| -------- |
 | user_id          | INT     | 用户ID     |
 | follow_user_id   | INT      | 关注用户ID |
 
@@ -348,7 +349,6 @@ verification_materials表
 | verification_record_id*   | INT         | 分类id    |
 | material_type     	 	| INT         | 分类id    |
 | url       			    | INT         | 分类id    |
-
 
 
 
