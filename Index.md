@@ -16,16 +16,10 @@ Superloop API 文档
 - 数据格式为JSON
 - 为防止session hijacking 强制使用https协议
 
-验证方式*
+验证方式
 ---------
 
-###方式一：cookie + session：
-
-使用cookie和session保存登录状态、用户名、用户信息，用于各接口鉴权。
-
-使用[`/login`](users.html#users-login)接口获取并设置`session id`
-
-###方式二: [Basic Auth](https://en.wikipedia.org/wiki/Basic_access_authentication)
+ [Basic Auth](https://en.wikipedia.org/wiki/Basic_access_authentication)
 
 使用`Authorization`请求头附带Base64编码的`用户名:密码`的字符串在所有需要鉴权的接口
 
