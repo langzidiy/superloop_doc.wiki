@@ -250,7 +250,7 @@ Superloop API 文档
 
 |        name       | table                             |  
 | ----------------- | --------------------------------- | 
-| 用户表             |  [users](table.html#users)    |
+| 用户表             |  [users](table.html#users)        |
 | 用户标签表         |  [user_tags](table.html#user_tags)    |
 | 教育经历表         |  [education](table.html#education）   |
 |工作经历表          |  [work_history](table.html#work_history)    |
@@ -261,7 +261,7 @@ Superloop API 文档
 | 话题表            |  [topics](table.html#topics)    |
 | 话题点赞表         |  [topic_thumbups](table.html#topic_thumbups）   |
 | 话题回复表         |  [topic_replies](table.html#topic_replies)    |
-| 话题回复点赞表     |  [topic_replies_thumbups](table.html#topic_replies_thumbups)    |
+| 话题回复点赞表     |  [topic_replies_thumbups](table.html#topic_replies_thumbups） |
 |  话题分类表        |  [topic_tags](table.html#topic_tags)    |
 | 话题关注表         |  [topic_follows](table.html#topic_follows)    |
 | 分享收藏表         |  [favourite_broadcasts](table.html#favourite_broadcasts)    |
@@ -269,7 +269,7 @@ Superloop API 文档
 | 用户余额表         |  [credits](table.html#credits)    |
 | 收支记录表         |  [transactions](table.html#transactions)    |
 | 地点表            |  [locations](table.html#locations)    |
-| 标签表            |  [tags](table.html#tags）    |
+| 标签表            |  [tags](table.html#tags） |
 | 举报表            |  [reports](table.html#reports)    |
 | 关注人关联表       |  [user_follows](table.html#user_follows)    |
 | 审核记录表         |  [verification_records](table.html#verification_records)    |
