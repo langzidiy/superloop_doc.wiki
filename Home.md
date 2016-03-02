@@ -19,6 +19,14 @@ Superloop API 文档
 验证方式*
 ---------
 
+###方式一：cookie + session：
+
+使用cookie和session保存登录状态、用户名、用户信息，用于各接口鉴权。
+
+使用[`/login`](users.html#users-login)接口获取并设置`session id`
+
+###方式二: [Basic Auth](https://en.wikipedia.org/wiki/Basic_access_authentication)
+
 使用`Authorization`请求头附带Base64编码的`用户名:密码`的字符串在所有需要鉴权的接口
 
 
@@ -96,10 +104,10 @@ Superloop API 文档
 
 |     接口名     | HTTP方法 | 权限 |                          URL                          |
 | -------------- | -------- | ---- | ----------------------------------------------------- |
-| 收藏分享       | POST     | user | [/favourites/broadcasts](#favourites-broadcasts-post) |
-| 获取收藏的分享 | GET      | user | [/favourites/broadcasts](#favourites-broadcasts-get)  |
-| 收藏话题       | POST     | user | [/favourites/topics](#favourites-topics-post)         |
-| 获取收藏的话题 | GET      | user | [/favourites/topics](#favourties-topics-get)          |
+| 收藏分享       | POST     | user | [/favourites/broadcasts](favourites.html#favourites-broadcasts-post) |
+| 获取收藏的分享 | GET      | user | [/favourites/broadcasts](favourites.html#favourites-broadcasts-get)  |
+| 收藏话题       | POST     | user | [/favourites/topics](favourites.html#favourites-topics-post)         |
+| 获取收藏的话题 | GET      | user | [/favourites/topics](favourites.html#favourties-topics-get)          |
 
 
 ###[搜索接口](search.html)
@@ -241,5 +249,6 @@ Superloop API 文档
 |   12 |        304 | 操作失败         | operation failure                          |
 |   13 |        405 | 方法不允许       | method not allowed                         |
 |   14 |        500 | 服务器内部错误   | internal error                             |
+
 
 
