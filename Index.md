@@ -252,7 +252,7 @@ Superloop API 文档
 | ----------------- | --------------------------------- | 
 | 用户表             |  [users](table.html#users)        |
 | 用户标签表         |  [user_tags](table.html#user_tags)    |
-| 教育经历表         |  [education](table.html#education）   |
+| 教育经历表         |  [education](table.html#education)    |
 |工作经历表          |  [work_history](table.html#work_history)    |
 | 分享附件表         |  [broadcast_attachments](table.html#broadcast_attachments)    |
 | 分享评论表         |  [broadcast_comments](table.html#broadcast_comments)    |
