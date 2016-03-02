@@ -259,9 +259,9 @@ Superloop API 文档
 | 分享点赞表         |  [broadcast_thumbups](table.html#broadcast_thumbups)    |
 | 分享评论点赞表     |  [broadcast_comment_thumbups](table.html#broadcast_comment_thumbups)    |
 | 话题表            |  [topics](table.html#topics)    |
-| 话题点赞表         |  [topic_thumbups](table.html#topic_thumbups）   |
+| 话题点赞表         |[topic_thumbups](table.html#topic_thumbups)    |
 | 话题回复表         |  [topic_replies](table.html#topic_replies)    |
-| 话题回复点赞表     |  [topic_replies_thumbups](table.html#topic_replies_thumbups） |
+| 话题回复点赞表     |  [topic_replies_thumbups](table.html#topic_replies_thumbups)    |
 |  话题分类表        |  [topic_tags](table.html#topic_tags)    |
 | 话题关注表         |  [topic_follows](table.html#topic_follows)    |
 | 分享收藏表         |  [favourite_broadcasts](table.html#favourite_broadcasts)    |
