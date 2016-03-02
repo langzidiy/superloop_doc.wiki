@@ -12,6 +12,7 @@ Superloop数据库表结构
 
 users表
 -------
+<a name="users"></a>
 
 > 用户数据表
 
@@ -331,7 +332,6 @@ verification_materials
 | verification_record_id*   | INT         | 分类id    |
 | material_type     	 	| INT         | 分类id    |
 | url       			    | INT         | 分类id    |
-
 
 
 
