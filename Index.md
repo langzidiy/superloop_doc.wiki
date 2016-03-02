@@ -269,7 +269,7 @@ Superloop API 文档
 | 用户余额表         |  [credits](table.html#credits)    |
 | 收支记录表         |  [transactions](table.html#transactions)    |
 | 地点表            |  [locations](table.html#locations)    |
-| 标签表            |  [tags](table.html#tags） |
+| 标签表            |  [tags](table.html#tags)    |
 | 举报表            |  [reports](table.html#reports)    |
 | 关注人关联表       |  [user_follows](table.html#user_follows)    |
 | 审核记录表         |  [verification_records](table.html#verification_records)    |
