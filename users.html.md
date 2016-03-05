@@ -87,6 +87,7 @@ permalink: /users.html
 | username | true | string | 4~60 | 用户名 |
 | password | true | string | 4~60 | 密码   |
 | nickname | true | string | 4~60 | 昵称   |
+| avatar | false | string | 1~2084 | 头像url   |
 
 #####返回值
 
