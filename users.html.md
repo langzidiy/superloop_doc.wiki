@@ -339,7 +339,12 @@ permalink: /users.html
             "avatar" : "http://s11.album.sina.com.cn/pic_3/4c543a9d020017zm",
             "cellphone" : "13800138000",
             "location" : "北京市 朝阳区",
-            "nickname" : "毛主席"
+            "nickname" : "毛主席",
+            "work_history": [{
+                          "id": 2,
+                          "company": "中南海",
+                          "position": "主席"
+                             }]
         }]
     }
 
