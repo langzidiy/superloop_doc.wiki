@@ -26,6 +26,7 @@ permalink: /topics.html
 | 删除回复*    | DELETE   | owner  | [/replies/:id](#replies-delete)                   |
 | 回复点赞     | POST     | user   | [/replies/:id/thumbups](#replies-thumbups-post)   |
 | 取消回复点赞 | DELETE   | user   | [/replies/:id/thumbups](#replies-thumbups-delete) |
+| 获取热门话题  | GET     | anyone | [/topics/popular](#topics-popular-get)            |
 
 <a name="topics"></a>
 
@@ -586,3 +587,42 @@ permalink: /topics.html
 | msg    | string | 响应消息 |
 
 #####备注
+
+
+
+<a name="topics-popular-get"></a>
+
+获取热门话题
+-------
+
+> 给回复点赞
+
+#####URL
+
+    GET topics/popular
+
+#####参数列表
+
+| 参数名  | 必要   | 类型 |  长度  |  默认值 |         描述     ｜
+| ------ | ----  | ---- | ----- | ------ |---------------- |
+| pager  | false | int  | 32bit |     20 | 每页所含条目数量   |
+| page   | false | int  | 32bit |      0 | 页码             |
+
+#####返回值
+
+    {
+        "code" : 0,
+        "msg" : "success",
+        "result":[
+                 ]
+    }
+
+#####返回字段说明
+
+| 字段名  |  类型   |   描述   |
+| ------ | ------ | -------- |
+| code   | int    | 响应代码  |
+| msg    | string | 响应消息  |
+| result | array  | 响应内容  |
+
+#####备注          |
