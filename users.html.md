@@ -33,6 +33,7 @@ permalink: /users.html
 | 删除工作经历         | DELETE   | user   | [/users/work_history/:id](#users-work-history-delete)          |
 | 添加用户标签         | POST     | user   | [/users/tags](#users-tags-post)                                |
 | 删除用户标签         | DELETE   | user   | [/users/tags/:id](#users-tags-delete)                          |
+| 获取推荐关注人       | GET      | user   | [/users/suggestions](#users-suggestions-get)                   |
 
 <a name="users-check-credentials"></a>
 
@@ -1038,5 +1039,45 @@ permalink: /users.html
 | ------ | ------ | -------- |
 | code   | int    | 响应代码 |
 | msg    | string | 响应消息 |
+
+#####备注
+
+
+<a name="users-suggestions-get"></a>
+
+获取推荐关注人
+------------
+
+> 获取推荐关注人
+
+#####URL
+
+    GET /users/suggestions
+
+#####参数列表
+
+| 参数名 |  必要 | 类型 |  长度 | 默认值 |       描述           |
+| ------ | ----- | ---- | ----- | ------ | ---------------- |
+| pager  | false | int  | 32bit |     20 | 每页所含条目数量   |
+| page   | false | int  | 32bit |      0 | 页码             |
+
+#####返回值
+
+    {
+        "code" : 0,
+        "msg" : "success",
+        "result":[
+                 {
+                  }
+                 ]
+    }
+
+#####返回字段说明
+
+| 字段名  |  类型   |   描述  |
+| -----  | ------ | --------|
+| code   | int    | 响应代码 |
+| msg    | string | 响应消息 |
+| result | string | 响应内容 |
 
 #####备注
