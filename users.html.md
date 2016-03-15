@@ -1066,10 +1066,13 @@ permalink: /users.html
     {
         "code" : 0,
         "msg" : "success",
-        "result":[
-                 {
-                  }
-                 ]
+        "result":[{
+                  "id" : 123456789,
+                  "gender" : 1,
+                  "avatar" : "http://s11.album.sina.com.cn/pic_3/4c543a9d020017zm",
+                   "location" : "北京市 朝阳区",
+                   "nickname" : "毛主席"
+                  }]
     }
 
 #####返回字段说明
