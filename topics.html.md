@@ -12,6 +12,7 @@ permalink: /topics.html
 | 发布话题     | POST     | user   | [/topics](#topics)                                |
 | 修改话题     | PUT      | owner  | [/topics/:id](#topics-put)                        |
 | 话题信息     | GET      | anyone | [/topics/:id](#topics-get)                        |
+| 话题内容     | GET      | anyone | [/topics/{id}/content](#topics-content-get)       |
 | 删除话题*    | DELETE   | owner  | [/topics/:id](#topics-delete)                     |
 | 关注话题     | POST     | user   | [/topics/:id/follow](#topics-follow-post)         |
 | 取消关注     | DELETE   | user   | [/topics/:id/follow](#topics-follow-delete)       |
@@ -138,6 +139,48 @@ permalink: /topics.html
                }
       }
 
+
+#####返回字段说明
+
+| 字段名 |  类型  |   描述   |
+| ------ | ------ | -------- |
+| code   | int    | 响应代码 |
+| msg    | string | 响应消息 |
+
+#####备注
+
+
+<a name="topics-content-get"></a>
+
+话题内容 
+-------
+
+> 话题内容 
+
+#####URL
+
+    GET /topics/{id}/content
+
+#####参数列表
+
+| 参数名 | 必要 | 类型 |  长度 |  描述  |
+| ------ | ---- | ---- | ----- | ------ |
+| :id    | true | long | 64bit | 话题id |
+
+#####返回值
+
+    {
+     "code": 0,
+     "message": "success",
+     "result": {
+                   "id": 30,
+                    "title": "下雪天出门要打伞吗",
+                    "content": "下雪天出门要打伞吗",
+                    "views": 4,
+                    "created": 1458175320065,
+                     "user": {"id": 607, "nickname": "test1"}
+                  }
+     }
 
 #####返回字段说明
 
