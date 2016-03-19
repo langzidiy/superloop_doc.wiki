@@ -43,8 +43,10 @@ permalink: /topics.html
 
 | 参数名  | 必要 |  类型  |  长度  | 描述 |
 | ------- | ---- | ------ | ------ | ---- |
-| tile    | true | string | 1~255  | 标题 |
-| content | true | string | 1~4095 | 内容 |
+|title    | true | string | 1~255  | 标题  |
+|content  | true | string | 1~4095 | 内容  |
+|tag_ids  |false | int    |        | 分类  |
+|imgs     |false | string |2084    |图片url｜
 
 #####返回值
 
@@ -99,10 +101,10 @@ permalink: /topics.html
 
 <a name="topics-get"></a>
 
-话题详情
+获取话题信息
 -------
 
-> 查看话题详情
+> 查看话题
 
 #####URL
 
@@ -116,26 +118,41 @@ permalink: /topics.html
 
 #####返回值
 
-    {
-        "code" : 0,
-        "msg" : "success",
-        "result" : {
-            "id" : 123456789,
-            "user" : {
-                "id" : 123456789,
-                "gender" : 1,
-                "avatar" : "http://s11.album.sina.com.cn/pic_3/4c543a9d020017zm",
-                "location" : "北京市 朝阳区",
-                "nickname" : "王二小"
-            },
-            "title" : "请问羊一天放养多少小时合适？？",
-            "content" : "一天几小时才是合理的",
-            "created" : 1440569734957,
-            "views" : 567,
-            "replies_cnt" : 200,
-            "thumbups_cnt" : 700
-        }
-    }
+{
+  "code": 0,
+  "message": "success",
+  "result": {
+    "id": 30,
+    "title": "下雪天出门要打伞吗",
+    "digest": "下雪天出门要打伞吗",
+    "views": 3,
+    "created": 1458175320065,
+    "user": {
+      "id": 607,
+      "nickname": "test1"
+    },
+    "tags": [
+      {
+        "name": "一级标签"
+      },
+      {
+        "name": "二级标签"
+      }
+    ],
+    "imgs": [
+      {
+        "id": 1,
+        "url": "imgs/aaa.jpg"
+      },
+      {
+        "id": 2,
+        "url": "imgs/bbb.jpg"
+      }
+    ],
+    "replies_cnt": 0,
+    "thumbups_cnt": 0
+  }
+}
 
 #####返回字段说明
 
