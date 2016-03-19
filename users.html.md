@@ -16,6 +16,7 @@ permalink: /users.html
 | 重置密码请求         | GET      | anyone | [/users/reset_password](#users-reset-password-get)             |
 | 重置密码             | POST     | anyone | [/users/reset_password](#users-reset-password-post)            |
 | 获取用户资料         | GET      | anyone | [/users/:id](#users-get)                                       |
+| 获取用户详细资料      | GET      | anyone | [/users/:id/details](#users-id-details)                        |
 | 获取用户关注         | GET      | anyone | [/users/:id/follows](#users-follows)                           |
 | 获取用户粉丝         | GET      | anyone | [/users/:id/followers](#users-followers)                       |
 | 获取用户发布的分享   | GET      | anyone | [/users/:id/broadcasts](#users-broadcasts)                     |
@@ -260,7 +261,7 @@ permalink: /users.html
 获取用户资料
 -------------
 
-> 获取用户详细资料
+> 获取用户基本资料
 
 #####URL
 
@@ -309,6 +310,65 @@ permalink: /users.html
 | result | object | 响应内容 |
 
 #####备注
+
+<a name="users-id-details"></a>
+
+获取用户资料
+-------------
+
+> 获取用户详细资料
+
+#####URL
+
+    GET /users/:id/details
+
+#####参数列表
+
+| 参数名 | 必要 | 类型 |  长度 |  描述  |
+| ------ | ---- | ---- | ----- | ------ |
+| :id    | true | long | 64bit | 用户id |
+
+#####返回值
+
+    {
+        "code" : 0,
+        "msg" : "success",
+        "result" : {
+            "id" : 123456789,
+            "gender" : 1,
+            "avatar" : "http://s11.album.sina.com.cn/pic_3/4c543a9d020017zm",
+            "location" : "北京市 朝阳区",
+            "nickname" : "毛主席",
+            "follows":23,
+            "followers":37,
+            "education" : [{
+                "id" : 123456789,
+                "institution" : "湖南省立第四师范",
+                "first_year" : "1913",
+                "department" : "政治系"
+            }],
+            "work_history" : [{
+                "id" : 123456789,
+                "company" : "CCP",
+                "position" : "总书记",
+                "location" : "北京",
+                "start_date" : "1930",
+                "end_date" : "1976"
+            }],
+            tags:[{"id":1,"name":"码农"},{"id":2,"name":"宅男"}]
+        }
+    }
+
+#####返回字段说明
+
+| 字段名 |  类型  |   描述   |
+| ------ | ------ | -------- |
+| code   | int    | 响应代码 |
+| msg    | string | 响应消息 |
+| result | object | 响应内容 |
+
+#####备注
+
 
 <a name="users-follows"></a>
 
