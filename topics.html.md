@@ -12,7 +12,7 @@ permalink: /topics.html
 | 发布话题     | POST     | user   | [/topics](#topics)                                |
 | 修改话题     | PUT      | owner  | [/topics/:id](#topics-put)                        |
 | 话题信息     | GET      | anyone | [/topics/:id](#topics-get)                        |
-| 话题内容     | GET      | anyone | [/topics/{id}/content](#topics-content-get)       |
+| 话题内容     | GET      | anyone | [/topics/:id/content](#topics-content-get)       |
 | 删除话题*    | DELETE   | owner  | [/topics/:id](#topics-delete)                     |
 | 关注话题     | POST     | user   | [/topics/:id/follow](#topics-follow-post)         |
 | 取消关注     | DELETE   | user   | [/topics/:id/follow](#topics-follow-delete)       |
