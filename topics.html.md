@@ -118,41 +118,26 @@ permalink: /topics.html
 
 #####返回值
 
-{
-  "code": 0,
-  "message": "success",
-  "result": {
-    "id": 30,
-    "title": "下雪天出门要打伞吗",
-    "digest": "下雪天出门要打伞吗",
-    "views": 3,
-    "created": 1458175320065,
-    "user": {
-      "id": 607,
-      "nickname": "test1"
-    },
-    "tags": [
-      {
-        "name": "一级标签"
-      },
-      {
-        "name": "二级标签"
+
+   {
+    "code": 0,
+    "message": "success",
+    "result": {
+               "id": 30,
+               "title": "下雪天出门要打伞吗",
+               "digest": "下雪天出门要打伞吗",
+               "views": 3,
+               "created": 1458175320065,
+               "user": {
+                       "id": 607,
+                       "nickname": "test1"
+                       },
+               "tags": [{ "name": "一级标签"},{"name": "二级标签"}],
+               "imgs": [{"id": 1, "url": "imgs/aaa.jpg"},{"id": 2,"url": "imgs/bbb.jpg"}],
+               "replies_cnt": 0,
+               "thumbups_cnt": 0
+               }
       }
-    ],
-    "imgs": [
-      {
-        "id": 1,
-        "url": "imgs/aaa.jpg"
-      },
-      {
-        "id": 2,
-        "url": "imgs/bbb.jpg"
-      }
-    ],
-    "replies_cnt": 0,
-    "thumbups_cnt": 0
-  }
-}
 
 #####返回字段说明
 
