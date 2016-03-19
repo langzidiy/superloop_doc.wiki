@@ -7,11 +7,11 @@ permalink: /topics.html
 话题接口
 ========
 
-|    接口名    | HTTP方法 |  权限  |                        URL                        |
-| ------------ | -------- | ------ | ------------------------------------------------- |
+|    接口名    | HTTP方法 |  权限  |                        URL                         |
+| ------------ | -------- | ------ | ------------------------------------------------ |
 | 发布话题     | POST     | user   | [/topics](#topics)                                |
 | 修改话题     | PUT      | owner  | [/topics/:id](#topics-put)                        |
-| 话题详情     | GET      | anyone | [/topics/:id](#topics-get)                        |
+| 话题信息     | GET      | anyone | [/topics/:id](#topics-get)                        |
 | 删除话题*    | DELETE   | owner  | [/topics/:id](#topics-delete)                     |
 | 关注话题     | POST     | user   | [/topics/:id/follow](#topics-follow-post)         |
 | 取消关注     | DELETE   | user   | [/topics/:id/follow](#topics-follow-delete)       |
@@ -118,8 +118,7 @@ permalink: /topics.html
 
 #####返回值
 
-
-   {
+    {
     "code": 0,
     "message": "success",
     "result": {
@@ -138,6 +137,7 @@ permalink: /topics.html
                "thumbups_cnt": 0
                }
       }
+
 
 #####返回字段说明
 
