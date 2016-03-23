@@ -742,3 +742,4 @@ permalink: /topics.html
 | result | array  | 响应内容  |
 
 #####备注 
+话题默认按发布时间逆序排序  order by id desc
