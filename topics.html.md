@@ -28,7 +28,7 @@ permalink: /topics.html
 | 回复点赞     | POST     | user   | [/replies/:id/thumbups](#replies-thumbups-post)   |
 | 取消回复点赞 | DELETE   | user   | [/replies/:id/thumbups](#replies-thumbups-delete) |
 | 获取热门话题  | GET     | anyone | [/topics/popular](#topics-popular-get)            |
-| 获取话题列表  | GET     | anyone | [/topics](#/topics-get)                           |
+| 获取话题列表  | GET     | anyone | [/topics](#topics-get)                           |
 
 
 <a name="topics"></a>
@@ -688,8 +688,7 @@ permalink: /topics.html
 
 #####备注 
 
-| 获取话题列表  | GET     | anyone | [/topics](#/topics-get)                           |         |
-<a name="topics-popular-get"></a>
+<a name="topics-get"></a>
 
 获取话题列表
 -------
