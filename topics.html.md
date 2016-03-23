@@ -28,6 +28,8 @@ permalink: /topics.html
 | 回复点赞     | POST     | user   | [/replies/:id/thumbups](#replies-thumbups-post)   |
 | 取消回复点赞 | DELETE   | user   | [/replies/:id/thumbups](#replies-thumbups-delete) |
 | 获取热门话题  | GET     | anyone | [/topics/popular](#topics-popular-get)            |
+| 获取话题列表  | GET     | anyone | [/topics](#/topics-get)                           |
+
 
 <a name="topics"></a>
 
@@ -644,7 +646,7 @@ permalink: /topics.html
 
 #####URL
 
-    GET topics/popular
+    GET /topics/popular
 
 #####参数列表
 
@@ -684,4 +686,60 @@ permalink: /topics.html
 | msg    | string | 响应消息  |
 | result | array  | 响应内容  |
 
-#####备注          |
+#####备注 
+
+| 获取话题列表  | GET     | anyone | [/topics](#/topics-get)                           |         |
+<a name="topics-popular-get"></a>
+
+获取话题列表
+-------
+
+> 获取话题列表
+
+#####URL
+
+    GET /topics
+
+#####参数列表
+
+| 参数名  | 必要   | 类型   |  长度  |  默认值 |         描述    |
+| ------ | ----  | ----   | ----- | ------ |----------------|
+| order  | false | String | 32bit |        | 排序字段        |
+| tag_id | false | int    | 32bit |        | 标签id         |
+| pager  | false | int    | 32bit |     20 | 每页所含条目数量  |
+| page   | false | int    | 32bit |      0 | 页码            |
+
+#####返回值
+
+    {
+        "code" : 0,
+        "msg" : "success",
+        "result":[{  
+                 "user" : {
+                          "id" : 123456789,
+                          "gender" : 1,
+                           "avatar" : "http://s11.album.sina.com.cn/pic_3/4c543a9d020017zm",
+                           "location" : "北京市 朝阳区",
+                           "nickname" : "王二小"
+                          },
+                 "id" : 123456789,
+                 "title" : "请问羊一天放养多少小时合适？？",
+                 "content" : "一天几小时才是合理的",
+                 "created" : 1440569734957,
+                 "views" : 567,
+                 "replies_cnt" : 200,
+                 "thumbups_cnt" : 700,
+                 "tags": [{ "name": "一级标签"},{"name": "二级标签"}],
+                 "imgs": [{"id": 1, "url": "imgs/aaa.jpg"},{"id": 2,"url": "imgs/bbb.jpg"}],
+                 }]
+    }
+
+#####返回字段说明
+
+| 字段名  |  类型   |   描述   |
+| ------ | ------ | -------- |
+| code   | int    | 响应代码  |
+| msg    | string | 响应消息  |
+| result | array  | 响应内容  |
+
+#####备注 
