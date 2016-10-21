@@ -9,7 +9,7 @@
 | 获取用户的文件列表 | GET     | user     | [/users/{userName}/files](#user_files_get)    |
 
 接口
-<a href="" id="user_files_get" name="user_files_get"></a>
+<a href="" id="tokens_get" name="tokens_get"></a>
 ===
 
     /tokens/{userName}
@@ -86,7 +86,7 @@
     }
 
 接口
-<a href="" id="tokens_get" name="tokens_get"></a>
+<a href="" id="user_files_get" name="user_files_get"></a>
 ===
 
     /tokens/{userName}
